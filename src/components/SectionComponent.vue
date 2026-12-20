@@ -1,12 +1,9 @@
-
-
 <script setup>
 import { computed } from 'vue'
-import articles from '../mock-data/articles.json'
 import ArticleComponent from './ArticleComponent.vue'
-import Article from '@/models/Article'
 import Section from '@/models/Section'
 import { allowedColors, defaultColor } from '@/constants'
+import { useArticlesStore } from '@/stores/articles'
 
 const props = defineProps({
   section: {
@@ -15,6 +12,8 @@ const props = defineProps({
   },
 })
 
+const articlesStore = useArticlesStore()
+
 const validColor = computed(() => {
   return allowedColors.includes(props.section.color)
     ? props.section.color
@@ -22,9 +21,9 @@ const validColor = computed(() => {
 })
 
 const sectionArticles = computed(() => {
-  return articles
-    .filter((article) => props.section.articlesIds.includes(article.id))
-    .map((e) => new Article(e.id, e.title, e.text, e.footer))
+  return articlesStore.articles.filter((article) =>
+    props.section.articlesIds.includes(article.id),
+  )
 })
 </script>
 
