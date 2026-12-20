@@ -2,25 +2,25 @@
   {
     "id": 1,
     "sectionTitle": "Política",
-    "sectionColor": "blue",
+    "sectionColor": "#EFF6FF",
     "sectionArticles": [1, 2, 3]
   },
   {
     "id": 2,
     "sectionTitle": "Economía",
-    "sectionColor": "green",
+    "sectionColor": "#F0FDF4",
     "sectionArticles": [4, 5, 6, 7]
   },
   {
     "id": 3,
     "sectionTitle": "Sociedad",
-    "sectionColor": "yellow",
+    "sectionColor": "#FFFBEB",
     "sectionArticles": [8, 9, 10]
   },
   {
     "id": 4,
     "sectionTitle": "Deportes",
-    "sectionColor": "red",
+    "sectionColor": "#FFF1F2",
     "sectionArticles": [11, 12, 13, 14]
   }
 ]

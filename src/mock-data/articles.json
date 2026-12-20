@@ -2,98 +2,84 @@
   {
     "id": 1,
     "title": "Debate parlamentario",
-    "color": "yellow",
     "text": "Los grupos parlamentarios presentan sus propuestas para la próxima legislatura.",
     "footer": "Redacción | Política"
   },
   {
     "id": 2,
     "title": "Acuerdos municipales",
-    "color": "green",
     "text": "El pleno municipal estudia nuevas medidas para mejorar los servicios públicos.",
     "footer": "Redacción | Política"
   },
   {
     "id": 3,
     "title": "Participación electoral",
-    "color": "blue",
     "text": "Una iniciativa ciudadana promueve la participación en las elecciones.",
     "footer": "Redacción | Política"
   },
   {
     "id": 4,
     "title": "Comercio local",
-    "color": "orange",
     "text": "Los pequeños comercios preparan nuevas campañas de promoción.",
     "footer": "Redacción | Economía"
   },
   {
     "id": 5,
     "title": "Empleo juvenil",
-    "color": "pink",
     "text": "Un programa de formación facilita el acceso al mercado laboral.",
     "footer": "Redacción | Economía"
   },
   {
     "id": 6,
     "title": "Energías renovables",
-    "color": "lightgray",
     "text": "Las empresas estudian inversiones en fuentes de energía limpia.",
     "footer": "Redacción | Economía"
   },
   {
     "id": 7,
     "title": "Mercado de la vivienda",
-    "color": "lightgray",
     "text": "Un informe analiza la evolución de los precios del alquiler.",
     "footer": "Redacción | Economía"
   },
   {
     "id": 8,
     "title": "Bibliotecas públicas",
-    "color": "yellow",
     "text": "Las bibliotecas amplían su oferta de actividades culturales.",
     "footer": "Redacción | Sociedad"
   },
   {
     "id": 9,
     "title": "Movilidad urbana",
-    "color": "green",
     "text": "Se proponen nuevas rutas para fomentar el transporte sostenible.",
     "footer": "Redacción | Sociedad"
   },
   {
     "id": 10,
     "title": "Voluntariado",
-    "color": "blue",
     "text": "Varias asociaciones organizan una jornada de colaboración ciudadana.",
     "footer": "Redacción | Sociedad"
   },
   {
     "id": 11,
     "title": "Liga de fútbol",
-    "color": "orange",
     "text": "Los equipos preparan la próxima jornada de competición.",
     "footer": "Redacción | Deportes"
   },
   {
     "id": 12,
     "title": "Maratón urbana",
-    "color": "pink",
     "text": "Los corredores ultiman su preparación para la carrera.",
     "footer": "Redacción | Deportes"
   },
   {
     "id": 13,
     "title": "Baloncesto juvenil",
-    "color": "lightgray",
     "text": "Los clubes locales organizan un torneo de categorías inferiores.",
     "footer": "Redacción | Deportes"
   },
   {
     "id": 14,
     "title": "Natación",
-    "color": "lightgray",
     "text": "El campeonato regional reúne a deportistas de diferentes clubes.",
     "footer": "Redacción | Deportes"
   }

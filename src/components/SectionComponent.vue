@@ -1,8 +1,11 @@
+
+
 <script setup>
 import { computed } from 'vue'
 import articles from '../mock-data/articles.json'
 import ArticleComponent from './ArticleComponent.vue'
 import Article from '@/models/Article'
+import { allowedColors, defaultColor } from '@/constants'
 
 const props = defineProps({
   sectionTitle: String,
@@ -10,16 +13,22 @@ const props = defineProps({
   sectionArticlesIds: Array,
 })
 
+const validColor = computed(() => {
+  return allowedColors.includes(props.sectionColor)
+    ? props.sectionColor
+    : defaultColor
+})
+
 const sectionArticles = computed(() => {
   return articles
     .filter((article) => props.sectionArticlesIds.includes(article.id))
-    .map((e) => new Article(e.id, e.title, e.color, e.text, e.footer))
+    .map((e) => new Article(e.id, e.title, e.text, e.footer))
 })
 </script>
 
 <template>
   <!-- section container -->
-  <div class="section__container" :style="{ background: props.sectionColor }">
+  <div class="section__container" :style="{ background: validColor }">
     <!-- section title -->
     <h2 class="section__title">{{ props.sectionTitle.toUpperCase() }}</h2>
     <!-- section articles -->
