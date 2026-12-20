@@ -1,10 +1,16 @@
+
 <script setup>
 import { useAuthStore } from '@/stores/auth'
-import sections from '@/mock-data/sections.json'
+import sectionsData from '@/mock-data/sections.json'
+import Section from '@/models/Section'
 import SectionComponent from '@/components/SectionComponent.vue'
 import { RouterLink } from 'vue-router'
 
 const authStore = useAuthStore()
+
+const sections = sectionsData.map(
+  (e) => new Section(e.id, e.sectionTitle, e.sectionColor, e.sectionArticles),
+)
 </script>
 
 <template>
@@ -17,12 +23,11 @@ const authStore = useAuthStore()
       <RouterLink>Nuevo artículo</RouterLink>
     </div>
   </nav>
+
   <SectionComponent
     v-for="section in sections"
     :key="section.id"
-    :section-title="section.sectionTitle"
-    :section-color="section.sectionColor"
-    :section-articles-ids="section.sectionArticles"
+    :section="section"
   />
 
   <footer>Usuario actual: {{ authStore.currentUser }}</footer>
